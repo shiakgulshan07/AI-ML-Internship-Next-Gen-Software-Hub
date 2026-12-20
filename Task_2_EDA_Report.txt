@@ -1,0 +1,41 @@
+
+TASK 2: DATA CLEANING AND EXPLORATORY DATA ANALYSIS (EDA)
+
+Intern: Shaik Gulshan
+Internship: AI & ML Internship
+Organization: Next Gen Software Hub
+
+1. Dataset
+Student Performance Dataset (Mathematics)
+Original dataset: 395 rows and 33 columns.
+
+2. Data Cleaning
+- Checked missing values.
+- No missing values were found.
+- Checked duplicate records.
+- No duplicate rows were found.
+- Detected possible outliers using the IQR method.
+- Applied IQR capping to numerical columns.
+
+3. Data Preprocessing
+- Converted categorical features using One-Hot Encoding.
+- Applied StandardScaler to numerical columns.
+
+4. Exploratory Data Analysis
+- Analyzed correlations between features.
+- Created a correlation heatmap.
+- Created a final grade distribution histogram.
+- Created a study time versus final grade boxplot.
+- Created an absences versus final grade scatterplot.
+
+5. Feature Analysis
+Identified the top 10 features most strongly correlated with
+the final grade (G3).
+
+6. Conclusion
+The dataset was explored, cleaned and prepared for further
+machine learning analysis. Correlation analysis helped identify
+features associated with students' final grades.
+
+Dataset Source:
+https://archive.ics.uci.edu/dataset/320/student-performance
